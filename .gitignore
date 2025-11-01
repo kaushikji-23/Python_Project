@@ -1,2 +1,47 @@
+# ---------------------------
+# Python cache and build files
+# ---------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+build/
+dist/
+
+# ---------------------------
+# Virtual environment folders
+# ---------------------------
+venv/
+.env/
+.env.local
+
+# ---------------------------
+# User uploads and generated outputs
+# ---------------------------
+user_uploads/
+static/reels/
+done.txt
+
+# ---------------------------
+# Sensitive and private files
+# ---------------------------
 config.py
-songs
+*.key
+*.secret
+*.pem
+
+# ---------------------------
+# Logs and temporary files
+# ---------------------------
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# ---------------------------
+# IDE and editor settings
+# ---------------------------
+.vscode/
+.idea/  
