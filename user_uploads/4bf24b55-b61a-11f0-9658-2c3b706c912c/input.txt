@@ -1,0 +1,10 @@
+file 'WhatsApp_Image_2025-10-31_at_02.03.57_0cbe3d3f.jpg'
+duration 1
+file 'WhatsApp_Image_2025-10-31_at_02.03.57_36af0898.jpg'
+duration 1
+file 'WhatsApp_Image_2025-10-31_at_02.03.57_7131b6cb.jpg'
+duration 1
+file 'WhatsApp_Image_2025-10-31_at_02.03.59_1bf3f489.jpg'
+duration 1
+file 'WhatsApp_Image_2025-10-31_at_02.03.59_fa0bc88a.jpg'
+duration 1

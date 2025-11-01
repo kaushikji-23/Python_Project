@@ -1,0 +1,1 @@
+ffmpeg -f concat -safe 0 -i "user_uploads\9c2c0632-b5c1-11f0-89a7-2c3b706c912c\input.txt" -i "user_uploads\9c2c0632-b5c1-11f0-89a7-2c3b706c912c\audio.mp3" -filter_complex "scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2:black" -c:v libx264 -c:a aac -shortest -r 30 -pix_fmt yuv420p "static\reels\9c2c0632-b5c1-11f0-89a7-2c3b706c912c.mp4"
